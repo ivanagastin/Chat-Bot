@@ -1,4 +1,6 @@
-# 🤖 ChatBot v2.0 — Rule-Based Python Chatbot
+# Intern ID : CITS1699
+
+# Basic ChatBot 
 
 A simple yet feature-rich **rule-based chatbot** built with pure Python.  
 No external libraries required — just Python's built-in `datetime` and `random` modules.
