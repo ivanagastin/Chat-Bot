@@ -1,5 +1,3 @@
-# Intern ID : CITS1699
-
 # Basic ChatBot 
 
 A simple yet feature-rich **rule-based chatbot** built with pure Python.  
